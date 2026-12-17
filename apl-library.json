@@ -1,0 +1,20 @@
+{
+  "name": "trakit",
+  "package": "trakit",
+  "version": "1.0.0",
+  "title": "مكتبة trakit للغة APL",
+  "description": "مكتبة trakit للغة APL. كلمات عربية للغة APL تلف حزمة trakit.",
+  "entry": "trakit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "trakit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "trakit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-trakit"
+}
